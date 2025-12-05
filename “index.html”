@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GadgetGuruHub — Mobile Accessories & Universal Combos</title>
+  <meta name="description" content="GadgetGuruHub - mobile accessories, universal display combos, repair guides & trending gadget reels. Free resources and product lists.">
+  <meta name="author" content="GadgetGuruHub">
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ff6b6b;--muted:#9aa4b2;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#e6eef6;background:linear-gradient(180deg,#071226 0%, #0f1724 100%);-webkit-font-smoothing:antialiased}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid rgba(255,255,255,0.03);backdrop-filter: blur(6px)}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ffd166);display:flex;align-items:center;justify-content:center;font-weight:700;color:#082032}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{padding:48px 24px;display:flex;gap:32px;align-items:center}
+    .hero .left{flex:1}
+    h1{margin:0;font-size:28px;color:#fff}
+    p.lead{color:var(--muted);margin-top:10px;line-height:1.6}
+    .cta{margin-top:18px}
+    .btn{background:linear-gradient(90deg,var(--accent),#ff9f1c);border:none;padding:12px 18px;color:#061322;border-radius:10px;font-weight:700;cursor:pointer}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:24px}
+    .card{background:var(--card);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px 0}
+    .muted{color:var(--muted);font-size:13px}
+    footer{padding:18px 24px;color:var(--muted);border-top:1px solid rgba(255,255,255,0.03);margin-top:24px}
+    .tag{display:inline-block;background:var(--glass);padding:6px 10px;border-radius:999px;font-weight:700;color:#cfe9ff;margin-right:8px}
+    .products{display:flex;flex-direction:column;gap:12px}
+    .product-row{display:flex;gap:10px;flex-wrap:wrap}
+    .prod{flex:1 1 160px;background:linear-gradient(180deg,#071a2a, #091a25);padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    .small{font-size:12px;color:var(--muted)}
+    .note{background:rgba(10,20,30,0.6);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    @media (max-width:760px){h1{font-size:22px}.hero{flex-direction:column;align-items:flex-start}}
+    /* subtle rainbow accents for list lines */
+    .rainbow-list p{margin:8px 0;padding:8px;border-radius:8px}
+    .c1{background:linear-gradient(90deg,#ff7b7b22,#ff7b7b11);border-left:4px solid #ff7b7b}
+    .c2{background:linear-gradient(90deg,#7bd8ff22,#7bd8ff11);border-left:4px solid #7bd8ff}
+    .c3{background:linear-gradient(90deg,#8dff7b22,#8dff7b11);border-left:4px solid #8dff7b}
+    .c4{background:linear-gradient(90deg,#c27bff22,#c27bff11);border-left:4px solid #c27bff}
+    .c5{background:linear-gradient(90deg,#ffd27b22,#ffd27b11);border-left:4px solid #ffd27b}
+    .c6{background:linear-gradient(90deg,#7bd1c622,#7bd1c611);border-left:4px solid #7bd1c6}
+    .c7{background:linear-gradient(90deg,#ff7bb022,#ff7bb011);border-left:4px solid #ff7bb0}
+    .c8{background:linear-gradient(90deg,#7b8bff22,#7b8bff11);border-left:4px solid #7b8bff}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">G</div>
+      <div>
+        <div style="font-weight:800;color:#fff">GadgetGuruHub</div>
+        <div class="small muted">Mobile accessories • Universal combos • Repair lists</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#combos">Combos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="left">
+      <h1>Free resources & universal combo lists for mobile repairers</h1>
+      <p class="lead">Simple, shareable lists of display folders / combos, product suggestions and reels-ready captions — ready to use for your shop or social page.</p>
+      <div class="cta"><button class="btn">Get Combo List (PDF)</button></div>
+    </div>
+    <div style="width:360px;max-width:40%">
+      <div class="card">
+        <h3>Top features</h3>
+        <div class="muted">• Universal & model‑group lists<br>• Easy to update CSV/Excel<br>• Shareable PDF for mechanics</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" style="padding:0 24px">
+    <div class="grid">
+      <div class="card">
+        <h3>Popular Accessories</h3>
+        <div class="products">
+          <div class="product-row">
+            <div class="prod">Universal Stand</div>
+            <div class="prod">Magnetic Wallet</div>
+            <div class="prod">Foldable Stand</div>
+          </div>
+          <div class="product-row">
+            <div class="prod">Display Combo (Model Specific)</div>
+            <div class="prod">Touch Digitizer</div>
+            <div class="prod">LCD Replacement</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 id="combos">Universal Combo Notes</h3>
+        <div class="note small">Below is an example universal-compatibility quick list. Each line is group of models that one display-folder can support. Always verify exact model before ordering.</div>
+        <div class="rainbow-list" style="margin-top:10px">
+          <!-- SAMPLE LINES: For full list, we can auto-insert your long list here -->
+          <p class="c1">1. Realme 6 Series — Realme 6 / 6i / 7 / 6s / Narzo 20 Pro / Narzo 30</p>
+          <p class="c2">2. Realme XT / Oppo K Series — Realme XT / K5 / K1 / Oppo Reno Z / R15x / X2 / K1</p>
+          <p class="c3">3. Realme C2 Series — Realme C2 / Oppo A1k</p>
+          <p class="c4">4. Oppo A3s Series — Oppo A3s / A5 / A12e / AX5 / Realme 2 / C1</p>
+          <p class="c5">5. Oppo F1s / A59 (Old)</p>
+          <p class="c6">6. Large OPPO Universal Combo — (many A-series & K-series models)</p>
+          <p class="c7">7. Realme 2 Pro Series — Realme 2 Pro / U1 / Oppo F9 / F9 Pro</p>
+          <p class="c8">8. Oppo A53 Family — A53 / A53s / A54 / Narzo 20 / Realme 7i / OnePlus N100</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Contact</h3>
+        <p class="small muted">For full sheet (Excel/CSV/PDF) or custom ordering help, message: <strong>your-email@example.com</strong></p>
+        <p class="small muted">Or WhatsApp: +91-xxxxxxxxxx</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <strong>GadgetGuruHub</strong> — Built free. Share this resource.
+  </footer>
+
+</body>
+</html>
